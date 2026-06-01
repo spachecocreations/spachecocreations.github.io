@@ -35,7 +35,7 @@
       </div>
 
       <aside class="hero-logo-card" aria-label="Spectrum Seek app icon">
-        <img src="../assets/spectrum-seek-icon.png" alt="Spectrum Seek app icon">
+        <img src="../assets/spectrum-seek/icon.png" alt="Spectrum Seek app icon">
         <div class="logo-caption">
           <span>iOS color matching game</span>
           <strong>Spectrum Seek</strong>
@@ -47,7 +47,7 @@
       <div class="section-heading split-heading">
         <div>
           <p class="eyebrow">What is inside</p>
-          <h2>Two games, one color playground.</h2>
+          <h2>Two color matching games in one color app.</h2>
         </div>
       </div>
 
@@ -94,7 +94,7 @@
           <div class="game-copy">
             <p class="game-label">Game 02</p>
             <h3>Pair Hunt</h3>
-            <p>Flip through 4 by 4 and 6 by 6 boards to find matching color pairs. Memory game energy, color science soul.</p>
+            <p>Play through 4 by 4 and 6 by 6 boards to find matching color pairs. Find all matching pairs. </p>
           </div>
           <div class="game-thumbnail pair-hunt-thumb" role="img" aria-label="Pair Hunt game thumbnail matching the app menu preview">
             <div class="game-preview-frame">
@@ -110,22 +110,178 @@
       </div>
     </section>
 
-    <section class="section screenshot-note">
-      <div>
-        <p class="eyebrow">Screenshots</p>
-        <h2>Real screenshots would be the next nice upgrade.</h2>
-        <p>
-          The little pictures above mirror the menu previews used in the app. For the
-          App Store and a more trustworthy marketing page, we should still capture real
-          iPhone screenshots from the simulator and add them as a separate screenshot section.
-        </p>
+    <section class="section screenshot-section">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="eyebrow">Screenshots</p>
+          <h2>Colorful puzzles, built for quick breaks.</h2>
+        </div>
       </div>
-      <a class="button primary" href="privacy.html">Read privacy policy</a>
+
+      <div class="screenshot-carousel" data-carousel aria-label="Spectrum Seek app screenshots">
+        <div class="carousel-dots" role="tablist" aria-label="Choose a screenshot">
+          <button class="carousel-dot active" type="button" role="tab" aria-selected="true" aria-controls="screenshot-slide-1" id="screenshot-tab-1">
+            <span class="sr-only">Choose your mode</span>
+          </button>
+          <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-controls="screenshot-slide-2" id="screenshot-tab-2">
+            <span class="sr-only">Start a Pair Hunt</span>
+          </button>
+          <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-controls="screenshot-slide-3" id="screenshot-tab-3">
+            <span class="sr-only">Track the board</span>
+          </button>
+          <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-controls="screenshot-slide-4" id="screenshot-tab-4">
+            <span class="sr-only">Spot the exact hue</span>
+          </button>
+          <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-controls="screenshot-slide-5" id="screenshot-tab-5">
+            <span class="sr-only">Sharpen your eye</span>
+          </button>
+        </div>
+
+        <div class="carousel-stage">
+          <figure class="screenshot-slide active" id="screenshot-slide-1" role="tabpanel" aria-labelledby="screenshot-tab-1">
+            <img src="../assets/spectrum-seek/screenshots/main-menu.png" alt="Spectrum Seek main menu showing True Hue and Pair Hunt options">
+            <figcaption>
+              <strong>Choose your mode</strong>
+              <span>True Hue and Pair Hunt sit side by side, with new daily challenges everyday.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screenshot-slide" id="screenshot-slide-2" role="tabpanel" aria-labelledby="screenshot-tab-2" hidden>
+            <img src="../assets/spectrum-seek/screenshots/pair-hunt-start.png" alt="Pair Hunt level start screen with a color grid">
+            <figcaption>
+              <strong>Start a Pair Hunt</strong>
+              <span>Open a board, memorize the colors, and clear matching pairs with as few misses as possible.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screenshot-slide" id="screenshot-slide-3" role="tabpanel" aria-labelledby="screenshot-tab-3" hidden>
+            <img src="../assets/spectrum-seek/screenshots/pair-hunt-progress.png" alt="Pair Hunt game in progress with matched spaces and remaining color tiles">
+            <figcaption>
+              <strong>Track the board</strong>
+              <span>Matched tiles disappear as the puzzle narrows, turning each move into a cleaner color read.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screenshot-slide" id="screenshot-slide-4" role="tabpanel" aria-labelledby="screenshot-tab-4" hidden>
+            <img src="../assets/spectrum-seek/screenshots/true-hue-level.png" alt="True Hue level screen showing color choices and progress">
+            <figcaption>
+              <strong>Spot the exact hue</strong>
+              <span>Compare a target color against nine candidates as the differences get more subtle.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screenshot-slide" id="screenshot-slide-5" role="tabpanel" aria-labelledby="screenshot-tab-5" hidden>
+            <img src="../assets/spectrum-seek/screenshots/true-hue-play.png" alt="True Hue puzzle screen with a target color and nine color choices">
+            <figcaption>
+              <strong>Sharpen your eye</strong>
+              <span>As you progress, the color differences get much smaller.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="carousel-controls" aria-label="Screenshot slideshow controls">
+          <button class="carousel-control" type="button" data-carousel-previous aria-label="Previous screenshot">
+            <span aria-hidden="true">‹</span>
+          </button>
+          <button class="carousel-control play-pause" type="button" data-carousel-toggle aria-label="Pause slideshow" aria-pressed="false">
+            <span aria-hidden="true" data-carousel-toggle-icon>Ⅱ</span>
+          </button>
+          <button class="carousel-control" type="button" data-carousel-next aria-label="Next screenshot">
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+      </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
     <p>&copy; 2026 Spectrum Seek. Part of SPacheco Creations.</p>
   </footer>
+
+  <script>
+    const carousel = document.querySelector("[data-carousel]");
+
+    if (carousel) {
+      const dots = Array.from(carousel.querySelectorAll(".carousel-dot"));
+      const slides = Array.from(carousel.querySelectorAll(".screenshot-slide"));
+      const previousButton = carousel.querySelector("[data-carousel-previous]");
+      const nextButton = carousel.querySelector("[data-carousel-next]");
+      const toggleButton = carousel.querySelector("[data-carousel-toggle]");
+      const toggleIcon = carousel.querySelector("[data-carousel-toggle-icon]");
+      let activeIndex = 0;
+      let isPlaying = true;
+      let intervalId;
+
+      const showSlide = (index) => {
+        activeIndex = (index + slides.length) % slides.length;
+
+        dots.forEach((item, dotIndex) => {
+          const isActive = dotIndex === activeIndex;
+          item.classList.toggle("active", isActive);
+          item.setAttribute("aria-selected", String(isActive));
+        });
+
+        slides.forEach((slide, slideIndex) => {
+          const isActive = slideIndex === activeIndex;
+          slide.classList.toggle("active", isActive);
+          slide.hidden = !isActive;
+        });
+      };
+
+      const stopAutoCycle = () => {
+        window.clearInterval(intervalId);
+      };
+
+      const startAutoCycle = () => {
+        stopAutoCycle();
+        intervalId = window.setInterval(() => {
+          showSlide(activeIndex + 1);
+        }, 5000);
+      };
+
+      const setPlaying = (shouldPlay) => {
+        isPlaying = shouldPlay;
+        toggleButton.setAttribute("aria-pressed", String(!isPlaying));
+        toggleButton.setAttribute("aria-label", isPlaying ? "Pause slideshow" : "Play slideshow");
+        toggleIcon.textContent = isPlaying ? "Ⅱ" : "▶";
+
+        if (isPlaying) {
+          startAutoCycle();
+        } else {
+          stopAutoCycle();
+        }
+      };
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener("click", () => {
+          showSlide(index);
+          if (isPlaying) {
+            startAutoCycle();
+          }
+        });
+      });
+
+      previousButton.addEventListener("click", () => {
+        showSlide(activeIndex - 1);
+        if (isPlaying) {
+          startAutoCycle();
+        }
+      });
+
+      nextButton.addEventListener("click", () => {
+        showSlide(activeIndex + 1);
+        if (isPlaying) {
+          startAutoCycle();
+        }
+      });
+
+      toggleButton.addEventListener("click", () => {
+        setPlaying(!isPlaying);
+      });
+
+      startAutoCycle();
+    }
+  </script>
 </body>
 </html>
